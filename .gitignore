@@ -37,5 +37,17 @@ yarn-error.*
 *.tsbuildinfo
 
 # generated native folders
-/ios
-/android
+# /ios
+# /android
+
+# Agent and debug logs
+logcat_dump.txt
+*.log
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Python Backend
+backend/venv/
+backend/__pycache__/
+backend/.env
